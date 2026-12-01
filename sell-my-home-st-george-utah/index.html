@@ -507,7 +507,8 @@
     }
     @media (max-width: 760px) {
       .strip-inner, .chips, .bio, .footer-inner { grid-template-columns: 1fr; }
-      .nav-right a:not(.phone-btn) { display: none; }
+      .nav-right a:not(.phone-btn):not(.nav-social) { display: none; }
+      .nav-right a.nav-social { display: inline-flex; }
       .bio img { max-width: 260px; }
     }
 
@@ -851,6 +852,45 @@
     .explore li a { display: block; border: 1px solid var(--line); padding: 0.9rem 1rem; background: var(--cream); font-weight: 600; color: var(--heading); }
     .explore li a:hover { border-color: var(--gold); color: var(--gold-dark); }
     .footer-links a { display: inline-block; margin-right: 0.6rem; }
+  
+    .nav-tools {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-social {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      color: var(--ink-soft) !important;
+      padding: 0;
+      letter-spacing: 0;
+    }
+    .nav-social svg { width: 20px; height: 20px; display: block; fill: currentColor; }
+    .nav-social:hover { color: var(--gold-dark) !important; }
+    .footer-social {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-top: 0.85rem;
+    }
+    .footer-social a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border: 1px solid rgba(200,178,130,0.45);
+      color: var(--gold);
+    }
+    .footer-social a:hover {
+      border-color: var(--gold);
+      color: #fff;
+      background: rgba(200,178,130,0.12);
+    }
+    .footer-social svg { width: 18px; height: 18px; display: block; fill: currentColor; }
   </style>
 </head>
 <body>
@@ -866,7 +906,10 @@
       <a href="/sell-my-home-st-george-utah/">Sell</a>
       <a href="/buy-a-home-st-george-utah/">Buy</a>
       <a href="/st-george-utah-real-estate/">St. George</a>
-      <a class="phone-btn" href="tel:4352465434">435-246-5434</a>
+      <div class="nav-tools">
+        <a class="nav-social" href="https://www.instagram.com/kyle_wipf_diamond_group/" target="_blank" rel="noopener noreferrer" aria-label="Kyle Wipf on Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 2.8A4.2 4.2 0 1 1 7.8 12 4.2 4.2 0 0 1 12 7.8zm0 2A2.2 2.2 0 1 0 14.2 12 2.2 2.2 0 0 0 12 9.8zM17.35 6.4a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05z"/></svg></a>
+        <a class="phone-btn" href="tel:4352465434">435-246-5434</a>
+      </div>
     </div>
   </nav>
 
@@ -914,7 +957,7 @@
 <h3>4. Negotiating and getting to closing</h3>
 <p>I'll help you compare offers, respond to inspection and appraisal issues, and keep the deal moving until closing.</p>
 <h3>Selling and buying at the same time?</h3>
-<p>I can coordinate both sides of your move. A past client recommended me in a St. George community thread on Reddit after I helped them both buy and sell.</p>
+<p>I can coordinate both sides of your move. A past client recommended me in a St. George community thread on Reddit after I helped them both buy and sell. If you're wondering whether to sell first or buy first, I wrote up <a href="/sell-first-or-buy-first/">the order I'd do it in</a>.</p>
 <h2>Selling a Cabin or Second Home?</h2>
 <hr class="gold-rule">
 <p>I also represent sellers of Southern Utah mountain and vacation properties. I currently have a \$1.575M cabin listed in Brian Head. <a href="https://www.utahrealestate.com/roster/agent.listings.report/agentid/97015"><strong>See my listings →</strong></a></p>
@@ -936,7 +979,7 @@
     <section>
       <h2>Explore more</h2>
       <hr class="gold-rule">
-      <ul class="explore"><li><a href="/st-george-utah-real-estate/">St. George Real Estate</a></li><li><a href="/buy-a-home-st-george-utah/">Buy a Home</a></li><li><a href="/washington-utah-real-estate/">Washington, UT</a></li><li><a href="/ivins-utah-real-estate/">Ivins, UT</a></li><li><a href="/santa-clara-utah-real-estate/">Santa Clara, UT</a></li><li><a href="/hurricane-utah-real-estate/">Hurricane, UT</a></li><li><a href="/new-construction-st-george-utah/">New Construction</a></li><li><a href="/custom-homes-st-george-utah/">Custom Homes</a></li><li><a href="/luxury-real-estate-st-george-utah/">Luxury Real Estate</a></li></ul>
+      <ul class="explore"><li><a href="/sell-first-or-buy-first/">Sell First or Buy First?</a></li><li><a href="/st-george-utah-real-estate/">St. George Real Estate</a></li><li><a href="/buy-a-home-st-george-utah/">Buy a Home</a></li><li><a href="/washington-utah-real-estate/">Washington, UT</a></li><li><a href="/ivins-utah-real-estate/">Ivins, UT</a></li><li><a href="/santa-clara-utah-real-estate/">Santa Clara, UT</a></li><li><a href="/hurricane-utah-real-estate/">Hurricane, UT</a></li><li><a href="/new-construction-st-george-utah/">New Construction</a></li><li><a href="/custom-homes-st-george-utah/">Custom Homes</a></li><li><a href="/luxury-real-estate-st-george-utah/">Luxury Real Estate</a></li></ul>
     </section>
   </main>
   <section class="get-in-touch" id="get-in-touch">
@@ -962,6 +1005,9 @@
         <p><a href="tel:4352465434">435-246-5434</a><br>
         <a href="mailto:kyle@stgeorgeishome.com">kyle@stgeorgeishome.com</a><br>
         <a href="https://www.stgeorgeishome.com/" target="_blank" rel="noopener noreferrer">stgeorgeishome.com</a></p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/kyle_wipf_diamond_group/" target="_blank" rel="noopener noreferrer" aria-label="Kyle Wipf on Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 2.8A4.2 4.2 0 1 1 7.8 12 4.2 4.2 0 0 1 12 7.8zm0 2A2.2 2.2 0 1 0 14.2 12 2.2 2.2 0 0 0 12 9.8zM17.35 6.4a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05z"/></svg></a>
+        </div>
       </div>
       <div>
         <p class="footer-title">Office</p>

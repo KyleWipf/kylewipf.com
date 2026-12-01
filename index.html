@@ -561,7 +561,8 @@
     }
     @media (max-width: 760px) {
       .strip-inner, .chips, .bio, .footer-inner { grid-template-columns: 1fr; }
-      .nav-right a:not(.phone-btn) { display: none; }
+      .nav-right a:not(.phone-btn):not(.nav-social) { display: none; }
+      .nav-right a.nav-social { display: inline-flex; }
       .nav-right { flex-direction: column-reverse; align-items: stretch; gap: 0.35rem; }
       .nav-right a.nav-pros { display: block; text-align: center; border: 1px solid var(--gold-dark); color: var(--gold-dark); padding: 0.35rem 0.5rem; font-size: 0.62rem; letter-spacing: 0.08em; white-space: nowrap; }
       .bio img { max-width: 260px; }
@@ -895,6 +896,83 @@
       .services-grid { grid-template-columns: 1fr; }
       a.service-card, .service-card { min-height: 300px; }
     }
+  
+    .nav-tools {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-social {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      color: var(--ink-soft) !important;
+      padding: 0;
+      letter-spacing: 0;
+    }
+    .nav-social svg { width: 20px; height: 20px; display: block; fill: currentColor; }
+    .nav-social:hover { color: var(--gold-dark) !important; }
+    .footer-social {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-top: 0.85rem;
+    }
+    .footer-social a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border: 1px solid rgba(200,178,130,0.45);
+      color: var(--gold);
+    }
+    .footer-social a:hover {
+      border-color: var(--gold);
+      color: #fff;
+      background: rgba(200,178,130,0.12);
+    }
+    .footer-social svg { width: 18px; height: 18px; display: block; fill: currentColor; }
+  
+    .trusted-pros-band {
+      background: var(--cream);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .trusted-pros-band-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: clamp(3rem, 6vw, 4.5rem) var(--pad);
+      text-align: center;
+    }
+    .trusted-pros-band h2 {
+      font-family: Cormorant Garamond, Georgia, serif;
+      font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+      color: var(--heading);
+      font-weight: 600;
+      line-height: 1.15;
+      margin: 0 auto 0.85rem;
+      max-width: 22ch;
+    }
+    .trusted-pros-band .gold-rule { margin-left: auto; margin-right: auto; }
+    .trusted-pros-band p {
+      margin: 0 auto 1.5rem;
+      max-width: 42rem;
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+    }
+    .btn-solid {
+      background: var(--ink);
+      color: var(--white) !important;
+      border: 1px solid var(--ink);
+    }
+    .btn-solid:hover {
+      background: #000;
+      border-color: #000;
+      color: var(--gold) !important;
+    }
   </style>
 </head>
 <body>
@@ -913,7 +991,10 @@
       <a href="/st-george-utah-real-estate/">St. George</a>
       <a href="#about">About</a>
       <a class="nav-pros" href="/trusted-pros/">Trusted Pros</a>
-      <a class="phone-btn" href="tel:4352465434">435-246-5434</a>
+      <div class="nav-tools">
+        <a class="nav-social" href="https://www.instagram.com/kyle_wipf_diamond_group/" target="_blank" rel="noopener noreferrer" aria-label="Kyle Wipf on Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 2.8A4.2 4.2 0 1 1 7.8 12 4.2 4.2 0 0 1 12 7.8zm0 2A2.2 2.2 0 1 0 14.2 12 2.2 2.2 0 0 0 12 9.8zM17.35 6.4a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05z"/></svg></a>
+        <a class="phone-btn" href="tel:4352465434">435-246-5434</a>
+      </div>
     </div>
   </nav>
 
@@ -1051,6 +1132,17 @@
       </div>
     </section>
 
+    <section class="trusted-pros-band" id="trusted-pros">
+      <div class="trusted-pros-band-inner">
+        <h2>Looking for Kyle's verified and trusted professionals?</h2>
+        <hr class="gold-rule">
+        <p>If you landed here and don't know me yet, this is a good place to start. These are the lenders, inspectors, contractors, and other local pros I personally trust — the same people I recommend to my own clients. Browse the list and reach out to anyone you need.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="/trusted-pros/">See Kyle's Trusted Pros</a>
+        </div>
+      </div>
+    </section>
+
     <section id="explore">
       <h2>Explore St. George and Southern Utah real estate</h2>
       <hr class="gold-rule">
@@ -1177,6 +1269,9 @@
         <a href="mailto:kyle@stgeorgeishome.com">kyle@stgeorgeishome.com</a><br>
         <a href="https://www.stgeorgeishome.com/" target="_blank" rel="noopener noreferrer">stgeorgeishome.com</a><br>
         <a href="/trusted-pros/">Kyle's Trusted Pros</a></p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/kyle_wipf_diamond_group/" target="_blank" rel="noopener noreferrer" aria-label="Kyle Wipf on Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H7zm5 2.8A4.2 4.2 0 1 1 7.8 12 4.2 4.2 0 0 1 12 7.8zm0 2A2.2 2.2 0 1 0 14.2 12 2.2 2.2 0 0 0 12 9.8zM17.35 6.4a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05z"/></svg></a>
+        </div>
       </div>
       <div>
         <p class="footer-title">Office</p>
